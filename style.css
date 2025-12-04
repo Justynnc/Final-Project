@@ -1,0 +1,42 @@
+html, 
+body { 
+    background-image: url("Paint.jpg");
+    height:100%;    
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover; 
+}
+  
+canvas {
+  display: block;
+  margin: auto;
+}
+
+h1 {
+  margin:15px;
+  background-color: white;
+  font-size: 30px;
+  text-align: center;
+  color: #0431b8;
+  font-family: "Courier New", sans-serif;
+}
+
+p1 {
+  margin:25px;
+  font-size: 20px;
+  text-align: left;
+  color: white;
+  font-weight: bold;
+  font-family: "Courier New", sans-serif;
+}
+
+
+button {
+  background-color: white;
+  color: black;
+  font-family:"Courier New";
+  font-weight: bold;
+}
+
+
+  
